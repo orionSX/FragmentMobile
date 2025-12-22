@@ -1,26 +1,25 @@
-<?xml version="1.0" encoding="utf-8"?>
+
 <resources>
-    <!-- Основные цвета Material Design -->
+    <!-- Основные цвета -->
     <color name="purple_200">#FFBB86FC</color>
     <color name="purple_500">#FF6200EE</color>
     <color name="purple_700">#FF3700B3</color>
     <color name="teal_200">#FF03DAC5</color>
     <color name="teal_700">#FF018786</color>
-
-    <!-- Базовые цвета -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="gray">#FF808080</color>
 
-    <!-- Цвета для темы -->
-    <color name="colorPrimary">#FF6200EE</color>
-    <color name="colorPrimaryDark">#FF3700B3</color>
-    <color name="colorAccent">#FF03DAC5</color>
-    <color name="colorSecondary">#FF03DAC5</color>
+    <!-- Дополнительные цвета для приложения -->
+    <color name="primary">#6200EE</color>
+    <color name="primary_dark">#3700B3</color>
+    <color name="primary_light">#BB86FC</color>
+    <color name="secondary">#03DAC5</color>
+    <color name="secondary_dark">#018786</color>
 
-    <!-- Для Material 3 -->
-    <color name="colorPrimaryVariant">#FF3700B3</color>
-    <color name="colorSecondaryVariant">#FF018786</color>
-    <color name="colorOnPrimary">@color/white</color>
-    <color name="colorOnSecondary">@color/black</color>
+    <!-- Цвета категорий -->
+    <color name="category_pens">#2196F3</color>      <!-- Синий для ручек -->
+    <color name="category_notebooks">#4CAF50</color>  <!-- Зеленый для тетрадей -->
+    <color name="category_pencils">#FF9800</color>    <!-- Оранжевый для карандашей -->
+    <color name="category_paper">#F44336</color>      <!-- Красный для бумаги -->
+    <color name="category_other">#9C27B0</color>      <!-- Фиолетовый для остального -->
 </resources>
